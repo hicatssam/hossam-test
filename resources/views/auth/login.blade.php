@@ -16,7 +16,7 @@
 
         <!-- Logo -->
         <div class="flex justify-center mb-4">
-            <img src="{{ asset('images/rasel-logo_1750670748699.png') }}" alt="Logo" class="w-20 h-20 rounded-full shadow-lg ring-2 ring-white/1">
+            <img src="{{ asset('images/hos-logo.png') }}" alt="Logo" class="w-20 h-20 rounded-full shadow-lg ring-2 ring-white/1">
         </div>
 
         <!-- Title -->
